@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <plurals name="etk">
+    <item quantity="other">Em foco. %d rostos detectados</item>
+    <item quantity="one">Em foco. %d rosto detectado</item>
+  </plurals>
+  <plurals name="etl">
+    <item quantity="other">%d fotos em sequência</item>
+    <item quantity="one">%d foto em sequência</item>
+  </plurals>
+  <plurals name="etm">
+    <item quantity="other">Intervalo: %d segundos</item>
+    <item quantity="one">Intervalo: %d segundo</item>
+  </plurals>
+  <plurals name="etn">
+    <item quantity="other">Duração: %d minutos</item>
+    <item quantity="one">Duração: %d minuto</item>
+  </plurals>
+  <plurals name="eto">
+    <item quantity="other">Velocidade: %dX</item>
+    <item quantity="one">Velocidade: %dX</item>
+  </plurals>
+  <plurals name="etp">
+    <item quantity="other">Duração: %d segundos</item>
+    <item quantity="one">Duração: %d segundo</item>
+  </plurals>
+  <plurals name="etq">
+    <item quantity="other">%d caracteres inseridos.</item>
+    <item quantity="one">%d caractere inserido.</item>
+  </plurals>
+  <plurals name="etr">
+    <item quantity="other">Insira até %d caracteres.</item>
+    <item quantity="one">Insira até %d caractere.</item>
+  </plurals>
+  <plurals name="ets">
+    <item quantity="other">Você pode conectar até %d câmeras à mesma rede</item>
+    <item quantity="one">Você pode conectar até %d câmera à mesma rede</item>
+  </plurals>
+  <plurals name="ett">
+    <item quantity="other">Você pode conectar até %d monitores à mesma rede</item>
+    <item quantity="one">Você pode conectar até %d monitor à mesma rede</item>
+  </plurals>
+  <plurals name="etu">
+    <item quantity="other">Você pode criar até %d clones por vez.</item>
+    <item quantity="one">Você pode criar até %d clone por vez.</item>
+  </plurals>
+  <plurals name="ety">
+    <item quantity="other">Avançar %d segundos</item>
+    <item quantity="one">Avançar %d segundo</item>
+  </plurals>
+  <plurals name="etz">
+    <item quantity="other">Retroceder %d segundos</item>
+    <item quantity="one">Retroceder %d segundo</item>
+  </plurals>
+  <plurals name="eu0">
+    <item quantity="other">%1$d min</item>
+    <item quantity="one">%1$d min</item>
+  </plurals>
+  <plurals name="eu1">
+    <item quantity="other">%1$d Segs</item>
+    <item quantity="one">%1$d Seg</item>
+  </plurals>
+  <plurals name="eu2">
+    <item quantity="other">Ligado no temporizador (%1$d As fotos serão transferidas para este dispositivo.</item>
+    <item quantity="one">Ligado no temporizador (%1$d As fotos serão transferidas para este dispositivo.</item>
+  </plurals>
+  <plurals name="eu3">
+    <item quantity="other">Apagar %1$d Rascunhos?</item>
+    <item quantity="one">Apagar %1$d Rascunho?</item>
+  </plurals>
+  <plurals name="eu4">
+    <item quantity="other">Somar a %d Predefinições</item>
+    <item quantity="one">Somar a %d predefinido</item>
+  </plurals>
+  <plurals name="eu5">
+    <item quantity="other">Apagar %d -Predefinições agora?</item>
+    <item quantity="one">Apagar %d -Padrão agora?</item>
+  </plurals>
+  <plurals name="eu6">
+    <item quantity="other">Deletado. %d Predefinições</item>
+    <item quantity="one">Deletado. %d predefinido</item>
+  </plurals>
+  <plurals name="eu7">
+    <item quantity="other">Importado %d Predefinições</item>
+    <item quantity="one">Importado %d predefinido</item>
+  </plurals>
+  <plurals name="eu8">
+    <item quantity="other">%d Novas notificações</item>
+    <item quantity="one">%d Nova notificação</item>
+  </plurals>
+  <plurals name="eu_">
+    <item quantity="other">%1$s Mins</item>
+    <item quantity="one">%1$s min</item>
+  </plurals>
+  <plurals name="eua">
+    <item quantity="other">Gravar %d segundos</item>
+    <item quantity="one">Gravar %d Segundo</item>
+  </plurals>
+  <plurals name="eub">
+    <item quantity="other">Você pode filmar vídeos de congelamento com até %d súbditos.</item>
+    <item quantity="one">Você pode filmar o tempo congelar vídeos apenas com %d Assunto.</item>
+  </plurals>
+  <plurals name="euc">
+    <item quantity="other">%1$s fotos</item>
+    <item quantity="one">%1$s Foto</item>
+  </plurals>
+</resources>
