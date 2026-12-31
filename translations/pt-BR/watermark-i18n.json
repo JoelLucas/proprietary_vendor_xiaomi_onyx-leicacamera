@@ -1,0 +1,81 @@
+{
+  "assets/watermarks/sports/76/i18n.json": {
+    "wm_sports_3_name": "Esportes 3"
+  },
+  "assets/watermarks/sports/75/i18n.json": {
+    "wm_sports_2_name": "Esportes 2"
+  },
+  "assets/watermarks/sports/77/i18n.json": {
+    "wm_sports_4_name": "Esportes 4"
+  },
+  "assets/watermarks/sports/122/i18n.json": {
+    "name": "Marca d’água beta 2025 (122)",
+    "wm_common_reminder_v3": "Não é possível remover marcas d\\'água ao editar fotos."
+  },
+  "assets/watermarks/sports/106/i18n.json": {
+    "wm_sports_106_name": "Esportes 1 (texto pequeno)"
+  },
+  "assets/watermarks/sports/74/i18n.json": {
+    "wm_sports_1_name": "Esportes 1"
+  },
+  "assets/watermarks/sports/121/i18n.json": {
+    "name": "Marca d’água beta 2025 (121)",
+    "wm_layout_left_tennis": "Borda de um lado, borda no lado esquerdo da imagem",
+    "wm_layout_right_tennis": "Borda de um lado, borda no lado direito da imagem",
+    "wm_common_reminder_v3": "Não é possível remover marcas d\\'água ao editar fotos."
+  },
+  "assets/watermarks/sports/120/i18n.json": {
+    "name": "Marca d’água beta 2025 (120)",
+    "pref_wm_patterning_title": "Ícones",
+    "wm_common_reminder_v3": "Não é possível remover marcas d\\'água ao editar fotos."
+  },
+  "assets/watermarks/tag/11/i18n.json": {
+    "wm_tag_reminder": "Esta marca d\\'água só pode ser usada no Modo foto. Disparo sequencial e imagens RAW não são suportadas.",
+    "wm_tag_reminder_v2": "Esta marca d\\'água só pode ser usada no Modo foto. Capturas sequenciais e imagens RAW não são suportadas.\\nNão é possível exibir marcas d\\'água ao reproduzir capturas dinâmicas.",
+    "wm_time_MM": "MM"
+  },
+  "assets/watermarks/leica/92/i18n.json": {
+    "wm_leica_92": "Leica 92"
+  },
+  "assets/watermarks/leica/88/i18n.json": {
+    "wm_leica_88": "Leica 88"
+  },
+  "assets/watermarks/leica/91/i18n.json": {
+    "leica_91": "Leica 91",
+    "wm_common_reminder_v2": "Não é possível remover marcas d\\'ágia na reprodução de capturas dinâmicas."
+  },
+  "assets/watermarks/leica/89/i18n.json": {
+    "wm_leica_89": "Leica 89"
+  },
+  "assets/watermarks/leica/93/i18n.json": {
+    "wm_leica_93_name": "Leica 93",
+    "wm_common_reminder_v2": "Não é possível remover marcas d\\'ágia na reprodução de capturas dinâmicas."
+  },
+  "assets/watermarks/leica/94/i18n.json": {
+    "wm_leica_94_name": "Leica 94"
+  },
+  "assets/watermarks/leica/111/i18n.json": {
+    "wm_leica_111": "Leica 111"
+  },
+  "assets/watermarks/leica/90/i18n.json": {
+    "wm_leica_90": "Leica 90"
+  },
+  "assets/watermarks/classic/96/i18n.json": {
+    "wm_classic_96_name": "Clássica 2 (texto pequeno)"
+  },
+  "assets/watermarks/classic/97/i18n.json": {
+    "wm_classic_97_name": "Clássica 3 (texto pequeno)",
+    "wm_common_reminder_v2": "Não é possível remover marcas d\\'ágia na reprodução de capturas dinâmicas."
+  },
+  "assets/watermarks/classic/99/i18n.json": {
+    "wm_classic_99_name": "Clássica 6 (texto pequeno)",
+    "wm_orientation_inner_border_left": "Borda em quatro lados, borda de conteúdo no lado esquerdo da imagem",
+    "wm_orientation_inner_border_right": "Borda em quatro lados, borda de conteúdo no lado direito da imagem"
+  },
+  "assets/watermarks/classic/98/i18n.json": {
+    "wm_classic_98_name": "Clássica 4 (texto pequeno)"
+  },
+  "assets/watermarks/film/103/i18n.json": {
+    "wm_film_103_name": "Filme 1 (texto pequeno)"
+  }
+}

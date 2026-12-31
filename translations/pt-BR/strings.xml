@@ -2398,4 +2398,35 @@ Desative para usar filtros de outras séries."</string>
   <string name="pb_summary_street">"Observação: este recurso foi desenvolvido para dispositivos incompatíveis com a fotografia de rua, que podem apresentar falhas ao entrar nesse modo. Dispositivos compatíveis nativamente devem manter esta opção desativada.
 ATIVADO: modo de compatibilidade
 DESATIVADO: modo padrão"</string>
+    <string name="f5c">Toque em \"Confirmar\" para coletar o log 284 e salvar as informações do erro</string>
+    <string name="f5d">Código do erro:</string>
+    <string name="f5e">Erro na câmera</string>
+    <string name="f5f">Nome da foto:</string>
+    <string name="f5g">Deslize três dedos para baixo para capturar a tela</string>
+    <string name="f5h">Horário do problema:</string>
+    <string name="f5i">Tipo de problema:</string>
+    <string name="f5j">Altitude</string>
+    <string name="f_r">A superestabilização está disponível no modo Vídeo; Ultra HD, nos modos Foto e Pro.\nOs dois estilos Leica estão disponíveis nos modos Foto, Retrato, Pro e Fotografia de rua.\nOs modos de medição, realce de foco, verificação de exposição e estilos fotográficos personalizados estão disponíveis no modo Pro.\nO modo de disparo permite captura única ou em sequência de alta velocidade nos modos de fotografia.</string>
+    <string name="faq">A compensação EV está disponível nos modos Foto, Vídeo, Pro e Fotografia de rua.\nISO, velocidade do obturador, balanço de branco e predefinições estão disponíveis no modo Pro.\nO foco está disponível nos modos Pro e Fotografia de rua; o desfoque de fundo, nos modos Retrato e Cinema.</string>
+    <string name="fb7">Ao selecionar o zoom contínuo, a troca de distância focal fica indisponível. Ao selecionar a troca de distância focal, o zoom contínuo fica indisponível.</string>
+    <string name="fbh">Acessórios</string>
+    <string name="ff4">Modo Cinema</string>
+    <string name="fr8">Faça um gesto de pinça com dois dedos para ajustar o zoom</string>
+    <string name="ftq">Animação do tutorial da câmera</string>
+    <string name="fus">Latitude</string>
+    <string name="fxg">Longitude</string>
+    <string name="g_8">Permissão restrita. Entre em contato com a equipe de desenvolvimento.</string>
+    <string name="gew">Empunhadura fotográfica</string>
+    <string name="gex">Anel de zoom</string>
+    <string name="ghk">Ativar cena \"%1$s\"</string>
+    <string name="ghl">Show</string>
+    <string name="ghn">Fogos de artifício</string>
+    <string name="gi8">Aumentar o tempo limite do foco por toque</string>
+    <string name="gih">Ativar zoom suave em vídeos</string>
+    <string name="gn4">Tirar fotos em intervalos durante a gravação</string>
+    <string name="gn7">Captura durante a gravação (DUMP NDD)</string>
+    <string name="gzm">Arraste suas funções favoritas para a barra superior</string>
+    <string name="gzn">Esta função não pode ser movida</string>
+    <string name="gzo">Barra superior</string>
+    <string name="gzp">Menu</string>
 </resources>
